@@ -1,0 +1,13 @@
+## Monochrome pixel launcher
+show=drun
+prompt=Run
+width=560
+height=360
+location=center
+allow_images=false
+columns=1
+lines=9
+insensitive=true
+hide_scroll=true
+matching=fuzzy
+gtk_dark=true
